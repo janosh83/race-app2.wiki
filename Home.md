@@ -1,11 +1,15 @@
 ## Next steps of development:
-1. Logging visit with picture
-2. Figure out the way how to deal with logging timeout. It requires some overall handler to redirect user back to loggin page
-3. Implement some better way how to create addresses for backend requests
-4. Addig support for tasks
-5. Computation of results
-6. Admin interface
-    1. see results and details of logged visits
-    2. import and modification of race data (races, teams, checkpoints and tasks)
-7. Internalization to multiple languages
-8. Implement some checks if picture comming with the visit is taken close to the checkpoint
+- [ ] Deploy app to the cloud
+- [ ] Logging visit with picture
+- [ ] Figure out the way how to deal with logging timeout. It requires some overall handler to redirect user back to loggin page
+- [x] Implement some better way how to create addresses for backend requests
+- [ ] Addig support for tasks
+- [ ] Computation of results
+- [ ] Admin interface
+    - [ ] see results and details of logged visits
+    - [ ] import and modification of race data (races, teams, checkpoints and tasks)
+- [ ] Internalization to multiple languages
+- [ ] Implement some checks if picture comming with the visit is taken close to the checkpoint
+- [ ] Implement support for race categories
+- [ ] Implement support for logging checkpoints and visist just for limited time. It hould be stored in team-race table as it can be different for Roadly users
+- [ ] Restoration of forgotten password, user change of the password
