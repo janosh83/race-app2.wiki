@@ -13,3 +13,4 @@
 - [ ] Implement support for race categories
 - [ ] Implement support for logging checkpoints and visist just for limited time. It hould be stored in team-race table as it can be different for Roadly users
 - [ ] Restoration of forgotten password, user change of the password
+- [ ] Better integration of Swagger API documentation (maybe switch it off in production)
