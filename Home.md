@@ -1,8 +1,6 @@
 ## Next steps of development:
-- [ ] Deploy app to the cloud
 - [ ] Logging visit with picture
 - [ ] Figure out the way how to deal with logging timeout. It requires some overall handler to redirect user back to loggin page
-- [x] Implement some better way how to create addresses for backend requests
 - [ ] Addig support for tasks
 - [ ] Computation of results
 - [ ] Admin interface
@@ -14,3 +12,7 @@
 - [ ] Implement support for logging checkpoints and visist just for limited time. It hould be stored in team-race table as it can be different for Roadly users
 - [ ] Restoration of forgotten password, user change of the password
 - [ ] Better integration of Swagger API documentation (maybe switch it off in production)
+
+Already completed:
+- [x] Deploy app to the cloud
+- [x] Implement some better way how to create addresses for backend requests
