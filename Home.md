@@ -1,5 +1,4 @@
 ## Next steps of development:
-- [ ] Logging visit with picture
 - [ ] Figure out the way how to deal with logging timeout. It requires some overall handler to redirect user back to loggin page
 - [ ] Addig support for tasks
 - [ ] Computation of results
@@ -13,6 +12,10 @@
 - [ ] Restoration of forgotten password, user change of the password
 - [ ] Better integration of Swagger API documentation (maybe switch it off in production)
 
+Front-end
+- [ ] Logging visit with picture
+
 Already completed:
 - [x] Deploy app to the cloud
 - [x] Implement some better way how to create addresses for backend requests
+- [x] Logging visit with picture
