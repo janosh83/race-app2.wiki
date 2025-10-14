@@ -6,6 +6,7 @@ TODO:
 - [ ] Figure out the way how to deal with logging timeout. It requires some overall handler to redirect user back to loggin page
 - [ ] Design some better way how to validate user/api input data
 - [ ] Computation of results
+- [ ] Implement some error logging
 - [ ] Admin interface
     - [ ] see results and details of logged visits
     - [ ] import and modification of race data (races, teams, checkpoints and tasks)
