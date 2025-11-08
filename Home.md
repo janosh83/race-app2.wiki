@@ -5,7 +5,6 @@ In progress:
 TODO:
 - [ ] Figure out the way how to deal with logging timeout. It requires some overall handler to redirect user back to loggin page
 - [ ] Design some better way how to validate user/api input data
-- [ ] Computation of results
 - [ ] Implement some error logging
 - [ ] Admin interface
     - [ ] see results and details of logged visits
@@ -24,3 +23,4 @@ Already completed:
 - [x] Deploy app to the cloud
 - [x] Implement some better way how to create addresses for backend requests
 - [x] Logging visit with picture
+- [x] Computation of results
