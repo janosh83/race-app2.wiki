@@ -1,6 +1,8 @@
 ## Next steps of development:
 In progress:
-- [ ] Implement support for race categories
+- [ ] Front-end: make it look better
+- [ ] Front-end: better and smarter handling of active races
+- [ ] Front-end: Logging visit with picture
 
 TODO:
 - [ ] Figure out the way how to deal with logging timeout. It requires some overall handler to redirect user back to loggin page
@@ -20,12 +22,10 @@ Roadly
 - [ ] Internalization to multiple languages
 - [ ] Store logging time constraints into registration to support Roadly
 
-Front-end
-- [ ] Logging visit with picture
-
 Already completed:
 - [x] Deploy app to the cloud
 - [x] Implement some better way how to create addresses for backend requests
 - [x] Logging visit with picture
 - [x] Computation of results
 - [x] Implement support for logging checkpoints and visist just for limited time.
+- [x] Implement support for race categories
