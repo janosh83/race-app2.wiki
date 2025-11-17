@@ -1,11 +1,9 @@
 ## Next steps of development:
 In progress:
 - [ ] Front-end: make it look better
-- [ ] Front-end: better and smarter handling of active races
 - [ ] Front-end: Logging visit with picture
 
 TODO:
-- [ ] Figure out the way how to deal with logging timeout. It requires some overall handler to redirect user back to loggin page
 - [ ] Design some better way how to validate user/api input data
 - [ ] Implement some error logging
 - [ ] Admin interface
@@ -29,3 +27,5 @@ Already completed:
 - [x] Computation of results
 - [x] Implement support for logging checkpoints and visist just for limited time.
 - [x] Implement support for race categories
+- [x] Figure out the way how to deal with logging timeout. It requires some overall handler to redirect user back to loggin page
+- [x] Front-end: better and smarter handling of active races
