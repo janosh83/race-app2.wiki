@@ -1,19 +1,18 @@
 ## Next steps of development:
 In progress:
-- [ ] Front-end: make it look better
 - [ ] Front-end: Logging visit with picture
 
 TODO:
-- [ ] Design some better way how to validate user/api input data
-- [ ] Implement some error logging
-- [ ] Admin interface
-    - [ ] see results and details of logged visits
-    - [ ] import and modification of race data (races, teams, checkpoints and tasks)
-- [ ] Implement some checks if picture comming with the visit is taken close to the checkpoint
-- [ ] Better integration of Swagger API documentation (maybe switch it off in production)
-- [ ] Addig support for tasks
 - [ ] Restoration of forgotten password, user change of the password
 - [ ] Sending emails from the app (new user, updated password etc.)
+- [ ] Addig support for tasks
+- [ ] Design some better way how to validate user/api input data
+- [ ] Implement some error logging
+- [ ] Implement some checks if picture comming with the visit is taken close to the checkpoint
+- [ ] Better integration of Swagger API documentation (maybe switch it off in production)
+- [ ] Fix backend tests
+- [ ] Implement some tests for front end
+- [ ] Fix documentation comment in backend
 
 Roadly
 - [ ] Connect the app with Stripe pluging to create user
@@ -29,3 +28,7 @@ Already completed:
 - [x] Implement support for race categories
 - [x] Figure out the way how to deal with logging timeout. It requires some overall handler to redirect user back to loggin page
 - [x] Front-end: better and smarter handling of active races
+- [x] Admin interface - initial version
+    - [x] see results and details of logged visits
+    - [x] import and modification of race data (races, teams, checkpoints and tasks)
+- [x] Front-end: make it look better
