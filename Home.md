@@ -1,6 +1,6 @@
 ## Next steps of development:
 In progress:
-- [ ] Front-end: Logging visit with picture
+
 
 TODO:
 - [ ] Restoration of forgotten password, user change of the password
@@ -32,3 +32,4 @@ Already completed:
     - [x] see results and details of logged visits
     - [x] import and modification of race data (races, teams, checkpoints and tasks)
 - [x] Front-end: make it look better
+- [x] Front-end: Logging visit with picture
