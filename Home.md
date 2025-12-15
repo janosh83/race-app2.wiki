@@ -3,8 +3,11 @@ In progress:
 
 
 TODO:
-- [ ] Restoration of forgotten password, user change of the password
+
 - [ ] Sending emails from the app (new user, updated password etc.)
+* * [ ] handle exceptions during sending email auth.py #400
+* * [ ] sending emails may live in separate file. emails may use template system
+* * [ ] how to setup outgoing address
 - [ ] Addig support for tasks
 - [ ] Design some better way how to validate user/api input data
 - [ ] Implement some error logging
@@ -12,7 +15,10 @@ TODO:
 - [ ] Better integration of Swagger API documentation (maybe switch it off in production)
 - [ ] Fix backend tests
 - [ ] Implement some tests for front end
+
+Documentattion:
 - [ ] Fix documentation comment in backend
+- [ ] Generate some better notes and examples how to run it in dev and prod
 
 Roadly
 - [ ] Connect the app with Stripe pluging to create user
@@ -33,3 +39,4 @@ Already completed:
     - [x] import and modification of race data (races, teams, checkpoints and tasks)
 - [x] Front-end: make it look better
 - [x] Front-end: Logging visit with picture
+- [x] Restoration of forgotten password, user change of the password
