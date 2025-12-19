@@ -6,9 +6,8 @@ TODO:
 
 - [ ] Sending emails from the app (new user, updated password etc.)
 * * [ ] handle exceptions during sending email auth.py #400
-* * [ ] sending emails may live in separate file. emails may use template system
+* * [x] sending emails may live in separate file. emails may use template system
 * * [ ] how to setup outgoing address
-- [ ] Addig support for tasks
 - [ ] Design some better way how to validate user/api input data
 - [ ] Implement some error logging
 - [ ] Implement some checks if picture comming with the visit is taken close to the checkpoint
@@ -40,3 +39,4 @@ Already completed:
 - [x] Front-end: make it look better
 - [x] Front-end: Logging visit with picture
 - [x] Restoration of forgotten password, user change of the password
+- [x] Adding support for tasks
