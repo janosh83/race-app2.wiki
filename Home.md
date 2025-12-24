@@ -4,6 +4,7 @@ In progress:
 
 TODO:
 
+- [ ] Sending emails to user when it is added to the race
 - [ ] Sending emails from the app (new user, updated password etc.)
 * * [ ] handle exceptions during sending email auth.py #400
 * * [x] sending emails may live in separate file. emails may use template system
