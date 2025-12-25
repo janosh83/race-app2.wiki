@@ -1,24 +1,29 @@
 ## Next steps of development:
 In progress:
 
-
 TODO:
-
-- [ ] Sending emails to user when it is added to the race
 - [ ] Sending emails from the app (new user, updated password etc.)
 * * [ ] handle exceptions during sending email auth.py #400
-* * [x] sending emails may live in separate file. emails may use template system
 * * [ ] how to setup outgoing address
 - [ ] Design some better way how to validate user/api input data
-- [ ] Implement some error logging
 - [ ] Implement some checks if picture comming with the visit is taken close to the checkpoint
 - [ ] Better integration of Swagger API documentation (maybe switch it off in production)
-- [ ] Fix backend tests
 - [ ] Implement some tests for front end
 
 Documentattion:
 - [ ] Fix documentation comment in backend
 - [ ] Generate some better notes and examples how to run it in dev and prod
+
+Frontend
+- [ ] test auto rerouting to login page (it may not be required from login page and password recovery page)
+- [ ] admin: rearange registrations page to better use space, test it and finally implement sending emails to all registred users with name and password setting
+
+Backend
+- [ ] Fix backend tests
+- [ ] Implement some error logging
+
+Deployment
+- [ ] setup persistent storing of uploaaded images
 
 Roadly
 - [ ] Connect the app with Stripe pluging to create user
