@@ -2,7 +2,7 @@
 In progress:
 
 TODO:
-- [ ] Sending emails from the app (new user, updated password etc.)
+- [x] Sending emails from the app (new user, updated password etc.)
 * * [ ] handle exceptions during sending email auth.py #400
 * * [ ] how to setup outgoing address
 - [ ] Design some better way how to validate user/api input data
@@ -11,15 +11,13 @@ TODO:
 - [ ] Implement some tests for front end
 
 Documentattion:
-- [ ] Fix documentation comment in backend
 - [ ] Generate some better notes and examples how to run it in dev and prod
 
 Frontend
 - [ ] test auto rerouting to login page (it may not be required from login page and password recovery page)
-- [ ] admin: rearange registrations page to better use space, test it and finally implement sending emails to all registred users with name and password setting
+- [ ] It needs to submit login upon hitting enter
 
 Backend
-- [ ] Fix backend tests
 - [ ] Implement some error logging
 
 Deployment
@@ -46,3 +44,6 @@ Already completed:
 - [x] Front-end: Logging visit with picture
 - [x] Restoration of forgotten password, user change of the password
 - [x] Adding support for tasks
+- [x] Fix backend tests
+- [x] admin: rearange registrations page to better use space, test it and finally implement sending emails to all registred users with name and password setting
+- [x] Fix documentation comment in backend
