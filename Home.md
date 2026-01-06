@@ -1,6 +1,10 @@
-## Next steps of development:
-In progress:
+## Known bugs
+- [ ] signed-races api is accessed even when at login page, which is not really needed. It make sense only when logged in.
+- [ ] when there is no active race selected Standing is still displayed in menu
+- [ ] tasks and checkpoints are still displayed aven after end of showing
+- [ ] auto reversion to login page is not working at cloud
 
+## Next steps of development:
 TODO:
 - [x] Sending emails from the app (new user, updated password etc.)
 * * [ ] handle exceptions during sending email auth.py #400
