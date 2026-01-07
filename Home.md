@@ -1,7 +1,5 @@
 ## Known bugs
 - [ ] signed-races api is accessed even when at login page, which is not really needed. It make sense only when logged in.
-- [ ] when there is no active race selected Standing is still displayed in menu
-- [ ] tasks and checkpoints are still displayed aven after end of showing
 - [ ] auto reversion to login page is not working at cloud
 
 ## Next steps of development:
@@ -14,25 +12,30 @@ TODO:
 - [ ] Better integration of Swagger API documentation (maybe switch it off in production)
 - [ ] Implement some tests for front end
 
-Documentattion:
+### Documentattion
 - [ ] Generate some better notes and examples how to run it in dev and prod
 
-Frontend
+### Frontend
 - [ ] test auto rerouting to login page (it may not be required from login page and password recovery page)
 - [ ] It needs to submit login upon hitting enter
 
-Backend
+### Backend
 - [ ] Implement some error logging
 
-Deployment
+### Deployment
 - [ ] setup persistent storing of uploaaded images
 
-Roadly
+### Roadly
 - [ ] Connect the app with Stripe pluging to create user
 - [ ] Internalization to multiple languages
 - [ ] Store logging time constraints into registration to support Roadly
 
-Already completed:
+## Completed
+### Fixed bugs
+- [x] when there is no active race selected Standing is still displayed in menu
+- [x] tasks and checkpoints are still displayed aven after end of showing
+
+### Features
 - [x] Deploy app to the cloud
 - [x] Implement some better way how to create addresses for backend requests
 - [x] Logging visit with picture
