@@ -1,6 +1,5 @@
 ## Known bugs
-- [ ] signed-races api is accessed even when at login page, which is not really needed. It make sense only when logged in.
-- [ ] auto reversion to login page is not working at cloud
+
 
 ## Next steps of development:
 TODO:
@@ -10,14 +9,9 @@ TODO:
 - [ ] Design some better way how to validate user/api input data
 - [ ] Implement some checks if picture comming with the visit is taken close to the checkpoint
 - [ ] Better integration of Swagger API documentation (maybe switch it off in production)
-- [ ] Implement some tests for front end
 
 ### Documentattion
 - [ ] Generate some better notes and examples how to run it in dev and prod
-
-### Frontend
-- [ ] test auto rerouting to login page (it may not be required from login page and password recovery page)
-- [ ] It needs to submit login upon hitting enter
 
 ### Backend
 - [ ] Implement some error logging
@@ -34,6 +28,8 @@ TODO:
 ### Fixed bugs
 - [x] when there is no active race selected Standing is still displayed in menu
 - [x] tasks and checkpoints are still displayed aven after end of showing
+- [x] signed-races api is accessed even when at login page, which is not really needed. It make sense only when logged in.
+- [x] auto reversion to login page is not working at cloud
 
 ### Features
 - [x] Deploy app to the cloud
@@ -54,3 +50,6 @@ TODO:
 - [x] Fix backend tests
 - [x] admin: rearange registrations page to better use space, test it and finally implement sending emails to all registred users with name and password setting
 - [x] Fix documentation comment in backend
+- [x] test auto rerouting to login page (it may not be required from login page and password recovery page)
+- [x] It needs to submit login upon hitting enter
+- [x] Implement some tests for front end
