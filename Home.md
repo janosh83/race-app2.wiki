@@ -3,18 +3,14 @@
 
 ## Next steps of development:
 TODO:
-- [x] Sending emails from the app (new user, updated password etc.)
 * * [ ] handle exceptions during sending email auth.py #400
 * * [ ] how to setup outgoing address
-- [ ] Design some better way how to validate user/api input data
 - [ ] Implement some checks if picture comming with the visit is taken close to the checkpoint
 - [ ] Better integration of Swagger API documentation (maybe switch it off in production)
 
 ### Documentattion
 - [ ] Generate some better notes and examples how to run it in dev and prod
 
-### Backend
-- [ ] Implement some error logging
 
 ### Deployment
 - [ ] setup persistent storing of uploaaded images
@@ -53,3 +49,6 @@ TODO:
 - [x] test auto rerouting to login page (it may not be required from login page and password recovery page)
 - [x] It needs to submit login upon hitting enter
 - [x] Implement some tests for front end
+- [x] Design some better way how to validate user/api input data
+- [x] Sending emails from the app (new user, updated password etc.)
+- [x] Implement some error logging
