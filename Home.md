@@ -1,19 +1,11 @@
-## Known bugs
-
-
 ## Next steps of development:
 TODO:
 * * [ ] handle exceptions during sending email auth.py #400
 * * [ ] how to setup outgoing address
-- [ ] Implement some checks if picture comming with the visit is taken close to the checkpoint
 - [ ] Better integration of Swagger API documentation (maybe switch it off in production)
 
 ### Documentattion
 - [ ] Generate some better notes and examples how to run it in dev and prod
-
-
-### Deployment
-- [ ] setup persistent storing of uploaaded images
 
 ### Roadly
 - [ ] Connect the app with Stripe pluging to create user
@@ -52,3 +44,5 @@ TODO:
 - [x] Design some better way how to validate user/api input data
 - [x] Sending emails from the app (new user, updated password etc.)
 - [x] Implement some error logging
+- [x] Implement some checks if picture comming with the visit is taken close to the checkpoint
+- [x] setup persistent storing of uploaaded images
