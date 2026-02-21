@@ -4,12 +4,8 @@ TODO:
 * * [ ] how to setup outgoing address
 - [ ] Better integration of Swagger API documentation (maybe switch it off in production)
 
-### Documentattion
-- [ ] Generate some better notes and examples how to run it in dev and prod
-
 ### Roadly
 - [ ] Connect the app with Stripe pluging to create user
-- [ ] Internalization to multiple languages
 - [ ] Store logging time constraints into registration to support Roadly
 
 ## Completed
@@ -45,4 +41,6 @@ TODO:
 - [x] Sending emails from the app (new user, updated password etc.)
 - [x] Implement some error logging
 - [x] Implement some checks if picture comming with the visit is taken close to the checkpoint
-- [x] setup persistent storing of uploaaded images
+- [x] setup persistent storing of uploaded images
+- [x] Generate some better notes and examples how to run it in dev and prod
+- [x] Internalization to multiple languages
